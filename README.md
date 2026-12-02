@@ -7,7 +7,7 @@ Right now I'm working on my own products. Before that I was a developer at Mile9
 ### Projects
 
 - [Notes AI](https://notes-ai.krishtasood.in/): a notes app that can summarise, rephrase and pull out key points. Next.js and Prisma.
-- [Linker Profile](https://linker-profile.krishtasood.in/): shareable link cards with profile pictures. Remix and Prisma.
+- [Linker Profile](https://linker-profile.krishtasood.in/): shareable link cards with profile pictures. Remix and Firebase.
 
 There's more on [krishtasood.in](https://krishtasood.in).
 
