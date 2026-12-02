@@ -16,10 +16,10 @@ Hi, I'm Krish Tasood (itskrish01). I'm an entrepreneur and software developer fr
 
 More case studies are on [krishtasood.in](https://krishtasood.in).
 
-### Languages and tools
+### Stack
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,react,redux,sass,nodejs,js,nextjs,tailwind,ts,express,firebase,bash,bootstrap,c,cpp,discordjs,docker,flutter,git,graphql,linux,mongodb,prisma,remix,supabase,vite,dart)](https://skillicons.dev)
+TypeScript, React, Next.js, Remix, Node.js, Prisma, Tailwind, Flutter and Dart.
 
 ### Elsewhere
 
-[Website](https://krishtasood.in) · [LinkedIn](https://www.linkedin.com/in/krishtasood/) · [Email](mailto:krishtasood@gmail.com)
+[Website](https://krishtasood.in) · [Email](mailto:krishtasood@gmail.com)
